@@ -24,6 +24,18 @@ footer {
 }
 
 li{
+  margin-bottom: 6  px;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #0066cc;
   margin-bottom: 6px;
 }
 
